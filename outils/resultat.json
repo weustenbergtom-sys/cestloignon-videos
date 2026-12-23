@@ -1,0 +1,14 @@
+{
+ "cle_presente": true,
+ "voix_guillaume": {
+  "http": 200,
+  "nom": "Guillaume - Narrator"
+ },
+ "synthese_vocale": {
+  "http": 422,
+  "motif": {
+   "type": "missing",
+   "msg": "Field required"
+  }
+ }
+}
