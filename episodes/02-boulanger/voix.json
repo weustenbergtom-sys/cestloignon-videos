@@ -1,0 +1,13 @@
+{
+ "voix": "Qrl71rx6Yg8RvyPYRGCQ",
+ "modele": "eleven_multilingual_v2",
+ "reglages": {
+  "stability": 0.45,
+  "similarity_boost": 0.78,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.92
+ },
+ "texte": "Tous les matins, le boulanger de notre quartier se trompait. Toujours avec le même client. Un petit garçon qui s'appelait Sami.\n\nChaque jour, avant l'école, Sami achetait une baguette. Et chaque jour, dans le sac, il y en avait deux.\n\nLa première fois, il était revenu sur ses pas. « Monsieur Henri, vous vous êtes trompé. » Henri avait regardé le sac, l'air embêté. « Ah... ma vieille tête. Garde-la, va. »\n\nLe lendemain, deux baguettes. Le jour d'après, deux baguettes et un croissant. Dans la file, on souriait. « Ce pauvre Henri ne sait plus compter. »\n\nLe soir, la maman de Sami coupait le pain. Avant, elle disait toujours qu'elle n'avait pas très faim. Depuis la deuxième baguette, elle mangeait aussi.\n\nLes années avaient passé. Sami avait grandi. Il avait quitté la ville pour apprendre un métier. Boulanger.\n\nUn soir d'hiver, il était revenu. La boulangerie était éteinte. Sur la porte, deux mots : « À vendre. »\n\nÀ l'intérieur, Henri était assis, tout seul, devant son four froid.\n\nSami avait posé une enveloppe sur le comptoir. Toutes ses économies. Henri avait compté les billets. Ses mains tremblaient. « Tu t'es trompé, mon garçon. Il y en a beaucoup trop. »\n\nSami avait souri. « Ah... ma vieille tête. Gardez-la, va. »\n\nLe lendemain, en rallumant le four, Sami avait trouvé un vieux carnet. À chaque page, la même ligne. « Une baguette pour Sami. Payée par Henri. »\n\nDes centaines de matins. Henri ne s'était jamais trompé. Pas une seule fois.\n\nAujourd'hui, la boulangerie est rouverte. Ce matin, une petite fille est revenue sur ses pas. « Monsieur, il y a deux baguettes. »\n\nSami a regardé Henri. Henri a regardé Sami. Et ils ont répondu ensemble : « Ah... ma vieille tête. »",
+ "sortie": "episodes/02-boulanger/voice"
+}
