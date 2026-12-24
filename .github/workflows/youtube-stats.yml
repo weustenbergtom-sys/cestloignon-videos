@@ -1,0 +1,34 @@
+name: Stats YouTube
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [stats]
+permissions:
+  contents: write
+concurrency: stats-youtube
+jobs:
+  lire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: stats
+      - name: Lire YouTube
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 youtube_stats.py
+      - name: Enregistrer
+        run: |
+          git config user.name "stats-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add youtube.json
+          # Une seule version des chiffres est gardée, pour ne pas remplir l'historique
+          if [ "$(git log -1 --format=%s)" = "Stats YouTube" ]; then
+            git commit --amend --no-edit --allow-empty
+          else
+            git commit --allow-empty -m "Stats YouTube"
+          fi
+          git push --force-with-lease=stats:$(git rev-parse origin/stats) origin HEAD:stats
