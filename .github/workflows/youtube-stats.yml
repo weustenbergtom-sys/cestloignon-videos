@@ -25,5 +25,10 @@ jobs:
           git config user.name "stats-bot"
           git config user.email "actions@users.noreply.github.com"
           git add youtube.json
-          git commit -m "Stats YouTube"
-          git push origin HEAD:stats
+          # Une seule version des chiffres est gardée, pour ne pas remplir l'historique
+          if [ "$(git log -1 --format=%s)" = "Stats YouTube" ]; then
+            git commit --amend --no-edit --allow-empty
+          else
+            git commit --allow-empty -m "Stats YouTube"
+          fi
+          git push --force-with-lease=stats:$(git rev-parse origin/stats) origin HEAD:stats
