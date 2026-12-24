@@ -1,0 +1,29 @@
+name: Stats YouTube
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [stats]
+permissions:
+  contents: write
+concurrency: stats-youtube
+jobs:
+  lire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: stats
+      - name: Lire YouTube
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 youtube_stats.py
+      - name: Enregistrer
+        run: |
+          git config user.name "stats-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add youtube.json
+          git commit -m "Stats YouTube"
+          git push origin HEAD:stats
