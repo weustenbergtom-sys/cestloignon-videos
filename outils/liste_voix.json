@@ -4,12 +4,12 @@
   "name": "Roger - Laid-Back, Casual, Resonant",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "american",
    "gender": "male",
    "descriptive": "classy",
-   "use_case": "conversational"
+   "use_case": "conversational",
+   "age": "middle_aged",
+   "accent": "american"
   }
  },
  {
@@ -17,12 +17,12 @@
   "name": "Sarah - Mature, Reassuring, Confident",
   "category": "premade",
   "labels": {
-   "age": "young",
    "language": "en",
-   "accent": "american",
    "gender": "female",
    "descriptive": "professional",
-   "use_case": "entertainment_tv"
+   "use_case": "entertainment_tv",
+   "age": "young",
+   "accent": "american"
   }
  },
  {
@@ -30,12 +30,12 @@
   "name": "Laura - Enthusiast, Quirky Attitude",
   "category": "premade",
   "labels": {
-   "age": "young",
    "language": "en",
-   "accent": "american",
    "gender": "female",
    "descriptive": "sassy",
-   "use_case": "social_media"
+   "use_case": "social_media",
+   "age": "young",
+   "accent": "american"
   }
  },
  {
@@ -43,12 +43,12 @@
   "name": "Charlie - Deep, Confident, Energetic",
   "category": "premade",
   "labels": {
-   "age": "young",
    "language": "en",
-   "accent": "australian",
    "gender": "male",
    "descriptive": "hyped",
-   "use_case": "conversational"
+   "use_case": "conversational",
+   "age": "young",
+   "accent": "australian"
   }
  },
  {
@@ -56,12 +56,12 @@
   "name": "George - Warm, Captivating Storyteller",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "british",
    "gender": "male",
    "descriptive": "mature",
-   "use_case": "narrative_story"
+   "use_case": "narrative_story",
+   "age": "middle_aged",
+   "accent": "british"
   }
  },
  {
@@ -69,11 +69,11 @@
   "name": "Callum - Husky Trickster",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
-   "language": "en",
-   "accent": "american",
    "gender": "male",
-   "use_case": "characters_animation"
+   "language": "en",
+   "use_case": "characters_animation",
+   "age": "middle_aged",
+   "accent": "american"
   }
  },
  {
@@ -81,12 +81,12 @@
   "name": "River - Relaxed, Neutral, Informative",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "american",
    "gender": "neutral",
    "descriptive": "calm",
-   "use_case": "conversational"
+   "use_case": "conversational",
+   "age": "middle_aged",
+   "accent": "american"
   }
  },
  {
@@ -94,12 +94,12 @@
   "name": "Harry - Fierce Warrior",
   "category": "premade",
   "labels": {
-   "age": "young",
    "language": "en",
-   "accent": "american",
    "gender": "male",
    "descriptive": "rough",
-   "use_case": "characters_animation"
+   "use_case": "characters_animation",
+   "age": "young",
+   "accent": "american"
   }
  },
  {
@@ -107,12 +107,12 @@
   "name": "Liam - Energetic, Social Media Creator",
   "category": "premade",
   "labels": {
-   "age": "young",
    "language": "en",
-   "accent": "american",
    "gender": "male",
    "descriptive": "confident",
-   "use_case": "social_media"
+   "use_case": "social_media",
+   "age": "young",
+   "accent": "american"
   }
  },
  {
@@ -120,12 +120,12 @@
   "name": "Alice - Clear, Engaging Educator",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "british",
    "gender": "female",
    "descriptive": "professional",
-   "use_case": "informative_educational"
+   "use_case": "informative_educational",
+   "age": "middle_aged",
+   "accent": "british"
   }
  },
  {
@@ -133,12 +133,12 @@
   "name": "Matilda - Knowledgable, Professional",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "american",
    "gender": "female",
    "descriptive": "upbeat",
-   "use_case": "informative_educational"
+   "use_case": "informative_educational",
+   "age": "middle_aged",
+   "accent": "american"
   }
  },
  {
@@ -146,12 +146,12 @@
   "name": "Will - Relaxed Optimist",
   "category": "premade",
   "labels": {
-   "age": "young",
    "language": "en",
-   "accent": "american",
    "gender": "male",
    "descriptive": "chill",
-   "use_case": "conversational"
+   "use_case": "conversational",
+   "age": "young",
+   "accent": "american"
   }
  },
  {
@@ -159,12 +159,12 @@
   "name": "Jessica - Playful, Bright, Warm",
   "category": "premade",
   "labels": {
-   "age": "young",
    "language": "en",
-   "accent": "american",
    "gender": "female",
    "descriptive": "cute",
-   "use_case": "conversational"
+   "use_case": "conversational",
+   "age": "young",
+   "accent": "american"
   }
  },
  {
@@ -172,12 +172,12 @@
   "name": "Eric - Smooth, Trustworthy",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "american",
    "gender": "male",
    "descriptive": "classy",
-   "use_case": "conversational"
+   "use_case": "conversational",
+   "age": "middle_aged",
+   "accent": "american"
   }
  },
  {
@@ -185,12 +185,12 @@
   "name": "Bella - Professional, Bright, Warm",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "american",
    "gender": "female",
    "descriptive": "professional",
-   "use_case": "informative_educational"
+   "use_case": "informative_educational",
+   "age": "middle_aged",
+   "accent": "american"
   }
  },
  {
@@ -198,12 +198,12 @@
   "name": "Chris - Charming, Down-to-Earth",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "american",
    "gender": "male",
    "descriptive": "casual",
-   "use_case": "conversational"
+   "use_case": "conversational",
+   "age": "middle_aged",
+   "accent": "american"
   }
  },
  {
@@ -211,12 +211,12 @@
   "name": "Brian - Deep, Resonant and Comforting",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "american",
    "gender": "male",
    "descriptive": "classy",
-   "use_case": "social_media"
+   "use_case": "social_media",
+   "age": "middle_aged",
+   "accent": "american"
   }
  },
  {
@@ -224,12 +224,12 @@
   "name": "Daniel - Steady Broadcaster",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "british",
    "gender": "male",
    "descriptive": "formal",
-   "use_case": "informative_educational"
+   "use_case": "informative_educational",
+   "age": "middle_aged",
+   "accent": "british"
   }
  },
  {
@@ -237,12 +237,12 @@
   "name": "Lily - Velvety Actress",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
    "language": "en",
-   "accent": "british",
    "gender": "female",
    "descriptive": "confident",
-   "use_case": "informative_educational"
+   "use_case": "informative_educational",
+   "age": "middle_aged",
+   "accent": "british"
   }
  },
  {
@@ -250,11 +250,11 @@
   "name": "Adam - Dominant, Firm",
   "category": "premade",
   "labels": {
-   "age": "middle_aged",
-   "language": "en",
-   "accent": "american",
    "gender": "male",
-   "use_case": "social_media"
+   "language": "en",
+   "use_case": "social_media",
+   "age": "middle_aged",
+   "accent": "american"
   }
  },
  {
@@ -262,12 +262,12 @@
   "name": "Bill - Wise, Mature, Balanced",
   "category": "premade",
   "labels": {
-   "age": "old",
    "language": "en",
-   "accent": "american",
    "gender": "male",
    "descriptive": "crisp",
-   "use_case": "advertisement"
+   "use_case": "advertisement",
+   "age": "old",
+   "accent": "american"
   }
  },
  {
@@ -275,11 +275,11 @@
   "name": "Guillaume - Narrator",
   "category": "professional",
   "labels": {
-   "accent": "standard",
-   "gender": "male",
    "descriptive": "casual",
-   "use_case": "narrative_story",
    "age": "middle_aged",
+   "use_case": "narrative_story",
+   "gender": "male",
+   "accent": "standard",
    "language": "fr"
   }
  }
