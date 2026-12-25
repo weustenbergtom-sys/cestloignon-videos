@@ -1,0 +1,13 @@
+{
+ "voix": "Qrl71rx6Yg8RvyPYRGCQ",
+ "modele": "eleven_multilingual_v2",
+ "reglages": {
+  "stability": 0.45,
+  "similarity_boost": 0.78,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.92
+ },
+ "texte": "Chaque Noël, chez Mamie Rose, personne n'avait le droit de s'asseoir sur cette chaise.\n\nL'assiette était servie. La bougie, allumée. Mais personne ne venait jamais.\n\nCette année-là, la petite Léa avait tendu la main. « Pas cette chaise ! »\n\nDans la famille, on chuchotait. C'était sûrement la place de Papy. Alors personne n'osait demander.\n\nLéa, elle, avait huit ans. Elle avait osé. « Mamie... c'est la chaise de Papy ? »\n\nRose avait souri. « Non, ma puce. Papy, lui, s'asseyait juste à côté. »\n\nC'était il y a trente ans, un soir de neige. Un petit garçon, tout seul, regardait la table à travers la vitre.\n\nRose n'avait posé aucune question. Elle avait ouvert la porte. Et elle avait ajouté une chaise.\n\nIl s'appelait Élias. Il avait mangé trois assiettes. Et pour la première fois depuis longtemps, il avait ri.\n\nAu matin, il était parti. Sur la chaise, il avait laissé un mot. « Je reviendrai. »\n\nDepuis, chaque Noël, Rose lui gardait sa place. Trente Noëls. Trente assiettes froides.\n\nCe soir-là encore, elle avait attendu. Longtemps. Et puis, elle avait soufflé la bougie. « L'année prochaine... peut-être. »\n\nToc. Toc. Toc.\n\nSur le seuil, il y avait un homme. Derrière lui, une femme, et deux enfants.\n\nIl avait cherché cette maison pendant des années. Il ne connaissait pas l'adresse. Il se souvenait seulement d'une fenêtre allumée, dans la neige.\n\nRose n'avait rien dit. Elle l'avait reconnu tout de suite.\n\nAlors, la fille d'Élias avait vu l'assiette, et la chaise vide. « Papa... elle fait comme nous ! »\n\nCar chez Élias aussi, chaque Noël, une chaise restait vide. C'était celle de Rose.\n\nCe soir-là, il avait fallu rajouter des chaises. Et Léa s'était enfin assise sur la chaise interdite. Sur les genoux d'Élias.\n\nEt pour la première fois en trente ans, il n'y avait plus une seule place vide.",
+ "sortie": "episodes/03-la-chaise-vide/voice"
+}
