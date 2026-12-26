@@ -1,0 +1,14 @@
+{
+ "voix": "KTVtx00RAbNdemrrs3Sw",
+ "modele": "eleven_multilingual_v2",
+ "reglages": {
+  "stability": 0.6,
+  "similarity_boost": 0.78,
+  "style": 0.0,
+  "use_speaker_boost": true,
+  "speed": 1.08
+ },
+ "texte": "Chaque soir, à vingt et une heures, une petite lampe s'allumait trois fois à cette fenêtre.\n\nEt chaque soir, très loin sur la mer, une lumière répondait. Trois fois.\n\nNoé avait sept ans. Son papa était pêcheur. Avant de partir, il lui avait dit : « Trois coups de lampe, ça veut dire bonne nuit. »\n\nAlors, tous les soirs, Noé disait bonne nuit à la mer. Et la mer lui répondait.\n\nLes saisons avaient passé. À l'école, on lui disait que son papa ne reviendrait pas.\n\nNoé souriait. « Si. Il me répond tous les soirs. »\n\nSa maman, elle, détournait les yeux.\n\nUne nuit, il y avait eu une tempête. Plus de lumière dans tout le village. Alors Noé avait pris une bougie. Une fois. Deux fois. Trois fois.\n\nRien.\n\nEt puis, tout au fond du noir... la lumière avait répondu.\n\nÀ vingt ans, Noé était monté au phare. Il voulait comprendre.\n\nLà-haut, il y avait un vieil homme. Marcel, le gardien.\n\nÀ vingt et une heures, Marcel s'était levé. De ses mains tremblantes, il avait caché la grande lampe. Une fois. Deux fois. Trois fois.\n\nAlors, Noé avait compris. Le bateau n'était jamais revenu. Depuis treize ans, c'était lui.\n\n« Je ne pouvais pas laisser un petit garçon sans réponse. »\n\nMarcel était devenu trop vieux pour monter les marches. Alors, Noé avait pris sa place.\n\nEt un soir, sur la côte, une petite lampe s'était allumée. Une fois. Deux fois. Trois fois.\n\nC'était une petite fille, à sa fenêtre. Elle disait bonne nuit à quelqu'un.\n\nNoé avait posé la main sur le volet. Et il avait répondu.\n\nOn ne peut pas toujours ramener ceux qu'on attend. Mais on peut être la lumière de quelqu'un.",
+ "sortie": "episodes/04-la-lumiere-du-phare/voice",
+ "nom": "tom"
+}
