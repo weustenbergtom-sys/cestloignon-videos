@@ -1,0 +1,14 @@
+{
+ "voix": "Qrl71rx6Yg8RvyPYRGCQ",
+ "modele": "eleven_multilingual_v2",
+ "reglages": {
+  "stability": 0.28,
+  "similarity_boost": 0.7,
+  "style": 0.65,
+  "use_speaker_boost": true,
+  "speed": 1.0
+ },
+ "texte": "C'est pas une larme... c'est de l'eau de mer !",
+ "sortie": "episodes/04-la-lumiere-du-phare/voice",
+ "nom": "oignon"
+}
