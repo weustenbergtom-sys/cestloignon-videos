@@ -11,5 +11,32 @@
    "msg": "Field required"
   }
  },
- "solde_chiffre": "holS4Ba0mYwD83djMt351sFlPMgC4BVvfvKyhwJqdY9nkIf4wOEoisV/7SBh4+ODTiTfgGl9gchzpHzOSACASNRNdVRGePa8wUXKNp2NbFppZIy/9ddd5K4KKO4MstuWv9YWHFclVZz0y72eP9S7iiIVQdGgNTcVFqxavYLPyFpa/FQB/SkDkbVsf07Jj5BttTiEQCgi27XWo7dTx5AnJ/BhqtGyzvEqPHWWNMEjMwz+qIKB+HsLGED/8OfDj7KX0cVuhjPL2IC6fqNgNBoOfCC7dfQGVov8TJUXE7SdgnmmXICazAGCuLS1zadQX+1AzEBnFN1FBCsBQSljOS/PCA=="
+ "liste": {
+  "http": 200,
+  "nombre": 24
+ },
+ "voix_tom": [
+  {
+   "voice_id": "KTVtx00RAbNdemrrs3Sw",
+   "name": "Tom",
+   "category": "generated",
+   "description": "Une voix masculine et très grave pour raconter des histoire autour d un feu ",
+   "labels": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "utilisable": {
+    "http": 422,
+    "motif": {
+     "type": "missing",
+     "msg": "Field required"
+    }
+   }
+  }
+ ],
+ "voix_du_compte": [
+  "Guillaume - Narrator",
+  "Jessica - Playful, Bright, Warm",
+  "Tom"
+ ]
 }
