@@ -275,12 +275,12 @@
   "name": "Guillaume - Narrator",
   "category": "professional",
   "labels": {
-   "descriptive": "casual",
-   "age": "middle_aged",
-   "use_case": "narrative_story",
    "gender": "male",
+   "descriptive": "casual",
+   "language": "fr",
    "accent": "standard",
-   "language": "fr"
+   "use_case": "narrative_story",
+   "age": "middle_aged"
   }
  }
 ]
