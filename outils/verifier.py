@@ -15,9 +15,10 @@ if K:
     c,d=appel('voices/'+V);r['voix_guillaume']={'http':c,'nom':d.get('name')} if c==200 else {'http':c,'motif':motif(d)}
     # Requete volontairement invalide (sans texte) : refusee avant toute generation, donc sans credit.
     c,d=appel('text-to-speech/'+V,{'model_id':'eleven_multilingual_v2'});r['synthese_vocale']={'http':c,'motif':motif(d)}
-    # Solde de credits : chiffre, car ce depot est public. Lecture seule, aucun credit utilise.
-    import subprocess,base64
-    c,d=appel('user/subscription');q={'http':c,**({k:d.get(k) for k in('tier','character_count','character_limit','next_character_count_reset_unix','billing_period','status')} if c==200 else {'motif':motif(d)})}
-    open('/tmp/p.pem','w').write('-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvxM6be/G/Kv3xexqWr9O\ntWZQGuAYUdd9BWMJkEbGNgoTp4dfO2XpJzPTeOtKE0DK7dsm2uUWmLpx5+ETeJak\nvaDqXAhMh6m0hxXRvzQyQcmNpEC56avGzbYF4vRdhRjOJunJrDJfSQmyjJsAoxQw\njOXTTGhUquxTlkj/phSDpGUZwum9RHN2aX2t5EPPvWNUafgSjDNI2+3FOJt4in7k\nwtHGEC0Do5c7uozeOy41uPxz0jsSBeAV6jWwbXXvt4u3p4A/7fefF2W1hA3YWz05\nWF3ELdl1MWwpuSZA7orC4DbgJ/ACFFAU7hJR5VnDUlEld6SryiVWAK5caSnKlFog\nUQIDAQAB\n-----END PUBLIC KEY-----\n')
-    r['solde_chiffre']=base64.b64encode(subprocess.run(['openssl','pkeyutl','-encrypt','-pubin','-inkey','/tmp/p.pem','-pkeyopt','rsa_padding_mode:oaep'],input=json.dumps(q)[:210].encode(),capture_output=True,check=True).stdout).decode()
+    # Cherche la voix creee par Michael : lecture seule, aucun credit.
+    c,d=appel('voices');L=d.get('voices',[]) if c==200 else [];r['liste']={'http':c,'nombre':len(L)}
+    r['voix_tom']=[{k:x.get(k) for k in('voice_id','name','category','description','labels')} for x in L if 'tom' in (x.get('name') or '').lower()]
+    r['voix_du_compte']=[x.get('name') for x in L if x.get('category')!='premade']
+    for x in r['voix_tom']:
+        c,d=appel('text-to-speech/'+x['voice_id'],{'model_id':'eleven_multilingual_v2'});x['utilisable']={'http':c,'motif':motif(d)}
 json.dump(r,open('outils/resultat.json','w'),indent=1,ensure_ascii=False);print(r)
