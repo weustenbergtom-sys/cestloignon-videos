@@ -1,0 +1,14 @@
+{
+ "voix": "KTVtx00RAbNdemrrs3Sw",
+ "modele": "eleven_multilingual_v2",
+ "reglages": {
+  "stability": 0.45,
+  "similarity_boost": 0.78,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.92
+ },
+ "texte": "Chaque soir, à vingt et une heures, une petite lampe s'allumait trois fois à cette fenêtre.\n\nEt chaque soir, très loin sur la mer, une lumière répondait.",
+ "sortie": "episodes/essai-tom/voice",
+ "nom": "tom"
+}
