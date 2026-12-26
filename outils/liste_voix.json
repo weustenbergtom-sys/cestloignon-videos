@@ -275,11 +275,33 @@
   "name": "Guillaume - Narrator",
   "category": "professional",
   "labels": {
-   "gender": "male",
+   "use_case": "narrative_story",
    "descriptive": "casual",
    "language": "fr",
-   "accent": "standard",
-   "use_case": "narrative_story",
+   "age": "middle_aged",
+   "gender": "male",
+   "accent": "standard"
+  }
+ },
+ {
+  "voice_id": "r1KmysJdVYZjJCm4mL3b",
+  "name": "Jessica - Playful, Bright, Warm",
+  "category": "professional",
+  "labels": {
+   "use_case": "conversational",
+   "accent": "american",
+   "descriptive": "upbeat",
+   "age": "young",
+   "gender": "female",
+   "language": "en"
+  }
+ },
+ {
+  "voice_id": "KTVtx00RAbNdemrrs3Sw",
+  "name": "Tom",
+  "category": "generated",
+  "labels": {
+   "gender": "male",
    "age": "middle_aged"
   }
  }
