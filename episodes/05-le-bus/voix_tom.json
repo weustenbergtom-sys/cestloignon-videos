@@ -1,0 +1,14 @@
+{
+ "voix": "KTVtx00RAbNdemrrs3Sw",
+ "modele": "eleven_multilingual_v2",
+ "reglages": {
+  "stability": 0.6,
+  "similarity_boost": 0.78,
+  "style": 0.0,
+  "use_speaker_boost": true,
+  "speed": 1.08
+ },
+ "texte": "Tous les matins, ce bus tombait en panne. Toujours deux minutes. Toujours au même arrêt.\n\nGeorges, le chauffeur, tapait sur le volant. « Ah, ce vieux moteur... »\n\nDerrière, ça râlait. Madame Colette regardait sa montre. Un monsieur en cravate soupirait très fort.\n\nEt chaque matin, juste avant que le bus reparte, une petite fille arrivait en courant. Inès, neuf ans. Le cartable ouvert, les lacets défaits. « Ouf ! Encore en panne ? J'ai trop de chance ! »\n\nInès déposait d'abord son petit frère à l'école maternelle. Sa maman, elle, travaillait déjà. Et le bus suivant passait une heure plus tard.\n\nUn lundi, Georges n'était pas là. À sa place, un jeune chauffeur. Très sérieux. Très à l'heure.\n\nÀ l'arrêt, personne. Il avait mis la main sur le levier.\n\nAlors, Madame Colette s'était levée. « Attendez ! J'ai perdu mon ticket. »\n\nElle l'avait dans la main.\n\nLe monsieur en cravate avait voulu payer. En pièces de un centime. Une. Par. Une.\n\nAu fond, un grand costaud avait crié : « Mon chat ! Où est mon chat ? » Il n'avait pas de chat.\n\nLe jeune chauffeur n'y comprenait rien. Et puis, dans le rétroviseur, il l'avait vue. Une petite fille, qui courait de toutes ses forces.\n\nTout le bus la regardait. Tout le bus retenait son souffle.\n\n« Ouf ! Encore en panne ? »\n\nIl y avait eu un silence. Et le jeune chauffeur avait tapé sur le volant. « Ah... ce vieux moteur. »\n\nLe moteur n'avait jamais eu de panne. Pas une seule. Et tout le monde le savait. Sauf Inès.\n\nLes mois avaient passé. Georges avait pris sa retraite. Un matin de pluie, il marchait vers l'arrêt, avec sa canne. Trop lentement. Il était en retard. Il le savait.\n\nMais au bout de la rue, le bus était là. Portes ouvertes.\n\nEt devant, une petite fille refaisait ses lacets. Très, très lentement. « Désolée, Monsieur Georges... ils sont tout le temps défaits. »\n\nSes lacets étaient parfaitement noués.\n\nParfois, on croit qu'on a de la chance. En vrai, c'est quelqu'un qui nous attend.",
+ "sortie": "episodes/05-le-bus/voice",
+ "nom": "tom"
+}
